@@ -12,9 +12,9 @@ If you're a developer or a sysadmin who had to deal with WordPress, many things 
 
 The tl;dr would be that WordPress's core still carries with it its origins as a PHP4 project.
 
-This complicates maintenance, safety (no namespaces, core files in front-facing folders,...), probably performance, and functionality (MySQL/MariaDB is fine as the only supported RDBMS, but it could be time to support other DBs).
+This complicates maintenance, safety (no namespaces, core files in front-facing folders,...), probably performance (no asynchronous PHP operations outside some weird AJAX, ...) & efficiency (too many operations or calls are repeated), and functionality (MySQL/MariaDB is fine as the only supported RDBMS, but it could be time to support other DBs).
 
-And other weird things like still having jQuery.
+And other weird things like still having jQuery and PHP 5.x support.
 
 The various (tentative) milestones would be:
  * v0.05: establish an object model compatible with the current WordPress
