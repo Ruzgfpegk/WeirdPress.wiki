@@ -16,6 +16,8 @@ This complicates maintenance, safety (no namespaces, core files in front-facing 
 
 And other weird things like still having jQuery and PHP 5.x support.
 
+Paradoxically, the goal of the "Weird" version is to be more "normal" than the "Word" one.
+
 The various (tentative) milestones would be:
  * v0.05: establish an object model compatible with the current WordPress
  * v0.1: implement basic objects
@@ -24,14 +26,26 @@ The various (tentative) milestones would be:
  * v1.0: drop-in replacement for simple installations, without Gutemberg or plugins
  * v2.0: support the WordPress plugin API
  * v3.0: establish a WeirdPress plugin API and move the WordPress compatibility classes to such a plugin
- * v3.x: adding "base" plugins (caching, ...) as WeirdPress plugins
+ * v3.x: adding "base" performance plugins (caching, query grouping, ...) as WeirdPress plugins
  * v4.0: ???
  * v5.0: PROFIT!
 
-# Ok but how?
+# Questions you could ask
 
-By drawing energy from the collective pool fed by people who are kinda disappointed with the current WordPress, while recognizing its strengths and usefulness.
+## Ok but how?
 
-# Is it doable?
+By drawing energy from the collective pool fed by people who are kinda disappointed with the current WordPress, while recognizing its strengths and usefulness. I'm sure many talented Automattic devs would like to do a "next-gen" version (and they may even already be working on it in secret), so it's not a project against them.
+
+## Is it doable?
 
 Probably not. We'll see.
+
+## lol you don't know WordPress
+
+Yeah, compared to some hardcore devs my knowledge is only surface-level, but I'm expecting to learn a lot during this.
+
+That being said I've used and hosted WordPress-based websites for about 15 years. I wrote [some tips](https://gist.github.com/Ruzgfpegk/4fd666180e40bb8a0e0608ad35fb5a88) recently.
+
+## Is a company paying you to work on this?
+
+No. Not yet, anyway.
